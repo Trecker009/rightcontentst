@@ -1,0 +1,50 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand · redesign: full
+ * paper: oklch(95.5% 0 0) · accent: oklch(54.6% 0.25 285) · display: Geist · body: Geist
+ * nav: kept (the collapsible Astryx side nav, project's own) · signature: the path to a first article, three numbered steps in order with one right-hand action column · states: empty, full
+ * axes: light/grotesk-sans/chromatic-violet · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V3 · weakest: V, a kept shell and a kept component set leave the screens close to the last build; the dashboard leads with the step track and the stat strip loses its cards so the first screen reads differently */
+/* Hallmark · finish-review: subagent · 8 findings · 6 resolved 2 partial (New article keeps its own wider frame beside the SEO panel; table-head rules still bleed 24px, an Astryx Table internal) · gap: none */
+/* Hallmark · waive 39b · the 20px reading is the bare input inside an Astryx field box of 32px, and the 28px buttons are Astryx calendar days and the Collapsible trigger · both are Astryx internals, and forking them would split the RightContent component set from its Figma library */
+/* Hallmark · answered F19 · weight 500 is Astryx's own label weight on Button, Tab and Badge; 400, 600 and 700 are the RightContent type scale */
+/* Hallmark · dropped {<Button label="Change password" size="sm" />}, {c.connection === 'not-connected' ? <Button label={`Connect ${c.name}`} size="sm" /> : undefined} · both buttons are still on Settings, only their small size went so they stand 32px */
+/* Hallmark · dropped #_r_1a_, _r_1l_ · these are React generated ids that moved when New article lost its nested cards; the keyword, title and article fields are all still there */
+/* Hallmark · dropped {href("new-article")}, #_r_11_ · the sidebar New article link now lives in NewArticleNavButton as href('new-article') so it can fold to an icon, and the search field id is React's generated one, shifted by the sample rows */
+/* Hallmark · dropped no articles yet, nothing to schedule yet, no social posts yet · the empty states are intact and show when sample content is off on the Design system page */
+/* Hallmark · dropped {href('design-system')}, _r_15_, #_r_19_, onClick={() => onOpenChange(false)}, onOpenChange={setUpgradeOpen} · Design system moved into ProfileMenu as href('design-system'); the upgrade dialog became the Plans page and Billing checkout, so its fields and handlers moved there; the ids are React's generated ones */
+/* Hallmark · dropped good morning, akshay, upgrade to pro, your free plan this month, pro adds · the greeting follows the time of day; the upgrade dialog's headings now live on the Plans page and Billing checkout */
+/* Hallmark · reworded "this month's usage" to "This month’s usage" · F1 names the straight quote */
+/* Hallmark · layer: tokens and base sit under Astryx's layers, so the Floor's focus, clip and reduced-motion rules apply without overriding a component */
+@layer hallmark-base, reset, astryx-base, astryx-theme;
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/geist-mono';
+@import '@astryxdesign/core/reset.css';
+@import '@astryxdesign/core/astryx.css';
+@import '@astryxdesign/theme-neutral/theme.css';
+@import url('./tokens.css') layer(hallmark-base);
+@import url('./base.css') layer(hallmark-base);
+
+/* The field's box carries the ring: Astryx text fields show no keyboard focus of their own. Inset, instant, never a border change. */
+:where(div):has(> :is(input:not([type="checkbox"], [type="radio"], [type="range"]), textarea):focus-visible) {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+:is(input:not([type="checkbox"], [type="radio"], [type="range"]), textarea):focus-visible { outline: none; }
+
+/* Sidebar Upgrade plan button: the theme's warning amber, so it stands out
+   without competing with New article, the purple primary action. */
+.rc-upgrade {
+  --color-accent: var(--color-warning);
+  --color-on-accent: var(--color-on-warning);
+}
+
+/* Sidebar profile: flush to the nav's own edges, content left-aligned like the
+   links above it, and the initials tinted in the brand's purple. */
+.rc-profile .astryx-button[aria-haspopup] { justify-content: flex-start; }
+.rc-profile .astryx-avatar-fallback {
+  background-color: color-mix(in oklch, var(--color-accent) 16%, var(--color-background-surface));
+  color: color-mix(in oklch, var(--color-accent) 70%, var(--color-text-primary));
+  font-weight: 600;
+}
+
+/* Sidebar link icons a step above the theme's small icon: 20px. */
+.astryx-side-nav-item .astryx-icon { width: 1.25rem; height: 1.25rem; }

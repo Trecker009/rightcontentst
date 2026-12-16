@@ -1,0 +1,33 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "brand",
+  "genre": "modern-minimal",
+  "axes": "light/grotesk-sans/chromatic-violet",
+  "hero": "none (app scope)",
+  "nav": "kept: collapsible side nav",
+  "footer": "none (app shell)",
+  "imagery": "none",
+  "photos": [],
+  "entry": "dashboard step track",
+  "fingerprint": "step-track + hairline stat strip + flat sections",
+  "sections": [
+   "dashboard",
+   "new-article",
+   "articles",
+   "social-posts",
+   "calendar",
+   "team",
+   "settings"
+  ],
+  "signature": "the path to a first article, three steps on one track",
+  "waived": [
+   "39b"
+  ],
+  "prompt": "Redesign the RightContent app screen by screen on the Astryx system with Hallmark taste and the audit findings; keep #6C3CFF, outline icons, no new functionality",
+  "date": "2026-12-15"
+ }
+]

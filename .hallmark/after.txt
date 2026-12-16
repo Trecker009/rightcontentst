@@ -1,0 +1,16 @@
+render tier: 75 screenshots in /Users/trecker/Library/Application Support/Claude/scratch-workspaces/22a6731d-c546-4f9a-a786-b2cc59d5beb0/9e7edca2-11f3-44a1-96c8-4e7f024cdbf1/scratch-2026-12-15-68bafd/rightcontent-ds/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+http://localhost:5173/#/articles
+  WAIVED 39b :1 [1440px] control height outside 32 to 52px: input.x1lliihq 20px
+http://localhost:5173/#/calendar
+  WAIVED 39b :1 [1440px] control height outside 32 to 52px: button.astryx-calendar-day 28px, button.astryx-calendar-day 28px, button.as…
+http://localhost:5173/#/new-article
+  WAIVED 39b :1 [1440px] control height outside 32 to 52px: input.x1lliihq 20px
+http://localhost:5173/#/settings/website
+  WAIVED 39b :1 [1440px] control height outside 32 to 52px: input.x1lliihq 20px, input.x1lliihq 20px, button.astryx-collapsible-trigger…
+http://localhost:5173/#/dashboard
+  ANSWERED F19 :1 [1440px] 4 font weights in running use (400, 500, 600, 700)
+http://localhost:5173/#/states
+  ANSWERED F19 :1 [1440px] 4 font weights in running use (400, 500, 600, 700)
+sloplint: 0 FAIL, 0 WARN, 4 WAIVED, 2 ANSWERED across 37 file(s) and 15 URL(s).
+kept: links 26/30 (4 dropped on record), fields 3/8 (5 dropped on record), handlers 58/60 (2 dropped on record), headings 20/28 (8 dropped on record), figures 3/3; before 7 FAIL, 8 REFLEX, now 0 FAIL, 0 REFLEX
+compare: .hallmark/compare.html shows before and after side by side
