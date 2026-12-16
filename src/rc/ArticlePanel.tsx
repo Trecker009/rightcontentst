@@ -81,10 +81,12 @@ export function ArticlePanel(props: ArticlePanelProps) {
   );
   return (
     <VStack gap={4}>
-      <SegmentedControl value={tab} onChange={(v) => setTab(v as 'settings' | 'seo')} label="Inspector view" layout="fill">
-        <SegmentedControlItem value="settings" label="Settings" icon={<Icon icon={SettingsIcon} size="sm" />} />
-        <SegmentedControlItem value="seo" label="SEO" icon={<Icon icon={GaugeIcon} size="sm" />} />
-      </SegmentedControl>
+      <VStack className="rc-seg">
+        <SegmentedControl value={tab} onChange={(v) => setTab(v as 'settings' | 'seo')} label="Inspector view" layout="fill">
+          <SegmentedControlItem value="settings" label="Settings" icon={<Icon icon={SettingsIcon} size="sm" />} />
+          <SegmentedControlItem value="seo" label="SEO" icon={<Icon icon={GaugeIcon} size="sm" />} />
+        </SegmentedControl>
+      </VStack>
       {tab === 'settings' ? <SettingsTab {...props} /> : <SeoTab {...props} schema={schema} onSchemaChange={setSchema} />}
     </VStack>
   );

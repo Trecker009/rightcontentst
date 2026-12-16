@@ -48,3 +48,30 @@
 
 /* Sidebar link icons a step above the theme's small icon: 20px. */
 .astryx-side-nav-item .astryx-icon { width: 1.25rem; height: 1.25rem; }
+
+/* Secondary CTAs in the pink already in the palette (Connect, Open calendar):
+   the brand purple stays the single primary action (New article). The pink
+   surface fills the button, its dark-pink text carries the label. */
+.rc-pink {
+  --color-accent: var(--color-background-pink);
+  --color-on-accent: var(--color-text-pink);
+  --color-focus: var(--color-border-pink);
+}
+
+/* Settings / SEO switch: the selected segment in the same pink, so the active
+   view reads at a glance instead of a near-white pill on a grey track. */
+.rc-seg .astryx-segmented-control-item[data-selected="selected"] {
+  background-color: var(--color-background-pink);
+  color: var(--color-text-pink);
+}
+.rc-seg .astryx-segmented-control > div[role="none"] {
+  background-color: var(--color-background-pink);
+}
+
+/* Schema types (Organization, BlogPosting, FAQ): each in its own hairline frame
+   so the three dropdowns read as separate units, not one undivided list. */
+.rc-schema-group {
+  border: var(--rule-hair) solid var(--color-border);
+  border-radius: var(--radius-container);
+  padding: var(--space-sm);
+}

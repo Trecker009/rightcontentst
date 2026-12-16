@@ -17,6 +17,8 @@ export interface FirstStep {
   isDone?: boolean;
   /** The current step: it carries the page's one primary button. */
   isPrimary?: boolean;
+  /** A supporting action in the palette's pink, set apart from the purple primary. */
+  tone?: 'pink';
 }
 
 /**
@@ -29,14 +31,20 @@ export function FirstSteps({steps}: {steps: FirstStep[]}) {
   return (
     <VStack gap={0}>
       {steps.map((step, i) => {
-        const action = (
-          <Button label={step.actionLabel} variant={step.isPrimary ? 'primary' : 'secondary'} href={step.href} />
+        const button = (
+          <Button
+            label={step.actionLabel}
+            variant={step.isPrimary || step.tone === 'pink' ? 'primary' : 'secondary'}
+            href={step.href}
+          />
         );
+        // A pink step fills the button from the palette's pink via .rc-pink.
+        const action = step.tone === 'pink' ? <HStack className="rc-pink">{button}</HStack> : button;
         return (
           <Fragment key={step.title}>
             {i > 0 && <Divider />}
             <HStack gap={4} vAlign="start" paddingBlock={4}>
-              <Text size="2xl" weight="semibold" hasTabularNumbers color={step.isPrimary ? 'accent' : 'secondary'}>
+              <Text size="2xl" weight="semibold" hasTabularNumbers color={step.isPrimary && !step.isDone ? 'accent' : 'secondary'}>
                 {i + 1}
               </Text>
               <StackItem size="fill">
