@@ -1,0 +1,726 @@
+{
+  "$description": "RightContent design tokens. Source of truth for light/dark values, resolved from the running app (Astryx rightcontent theme + src/tokens.css). Regenerate outputs with: node scripts/build-tokens.mjs",
+  "$modes": {
+    "light": "prefers-color-scheme: light",
+    "dark": "prefers-color-scheme: dark"
+  },
+  "color": {
+    "accent": {
+      "css": "--color-accent",
+      "light": "#6c3cff",
+      "dark": "#6c3cff",
+      "pinned": true
+    },
+    "accent-muted": {
+      "css": "--color-accent-muted",
+      "light": "#d1d1ef",
+      "dark": "#432f99",
+      "pinned": false
+    },
+    "background-blue": {
+      "css": "--color-background-blue",
+      "light": "#b9d7ff",
+      "dark": "#253c5a",
+      "pinned": false
+    },
+    "background-body": {
+      "css": "--color-background-body",
+      "light": "#f1f1f1",
+      "dark": "#1b1b1b",
+      "pinned": false
+    },
+    "background-card": {
+      "css": "--color-background-card",
+      "light": "#ffffff",
+      "dark": "#1b1b1b",
+      "pinned": false
+    },
+    "background-cyan": {
+      "css": "--color-background-cyan",
+      "light": "#9ae2f4",
+      "dark": "#274046",
+      "pinned": false
+    },
+    "background-error-inverted": {
+      "css": "--color-background-error-inverted",
+      "light": "#aa071e",
+      "dark": "#e3193b",
+      "pinned": false
+    },
+    "background-gray": {
+      "css": "--color-background-gray",
+      "light": "#e2e2e2",
+      "dark": "#303030",
+      "pinned": false
+    },
+    "background-green": {
+      "css": "--color-background-green",
+      "light": "#bce0bb",
+      "dark": "#2b422b",
+      "pinned": false
+    },
+    "background-inverted": {
+      "css": "--color-background-inverted",
+      "light": "#0a1317",
+      "dark": "#ffffff",
+      "pinned": false
+    },
+    "background-muted": {
+      "css": "--color-background-muted",
+      "light": "#f1f1f1",
+      "dark": "#1b1b1b",
+      "pinned": false
+    },
+    "background-orange": {
+      "css": "--color-background-orange",
+      "light": "#ffc7a1",
+      "dark": "#503424",
+      "pinned": false
+    },
+    "background-pink": {
+      "css": "--color-background-pink",
+      "light": "#ffc0d7",
+      "dark": "#572b3d",
+      "pinned": false
+    },
+    "background-popover": {
+      "css": "--color-background-popover",
+      "light": "#ffffff",
+      "dark": "#1b1b1b",
+      "pinned": false
+    },
+    "background-purple": {
+      "css": "--color-background-purple",
+      "light": "#f7d5ff",
+      "dark": "#4a2f51",
+      "pinned": false
+    },
+    "background-red": {
+      "css": "--color-background-red",
+      "light": "#ffc4be",
+      "dark": "#5b2b28",
+      "pinned": false
+    },
+    "background-surface": {
+      "css": "--color-background-surface",
+      "light": "#ffffff",
+      "dark": "#262626",
+      "pinned": false
+    },
+    "background-teal": {
+      "css": "--color-background-teal",
+      "light": "#a9e2d6",
+      "dark": "#28413c",
+      "pinned": false
+    },
+    "background-yellow": {
+      "css": "--color-background-yellow",
+      "light": "#fae19e",
+      "dark": "#453a1c",
+      "pinned": false
+    },
+    "border": {
+      "css": "--color-border",
+      "light": "#00000014",
+      "dark": "#ffffff1a",
+      "pinned": false
+    },
+    "border-blue": {
+      "css": "--color-border-blue",
+      "light": "#a1caff",
+      "dark": "#5aa0f8",
+      "pinned": false
+    },
+    "border-control": {
+      "css": "--color-border-control",
+      "light": "#848484",
+      "dark": "#777777",
+      "pinned": false
+    },
+    "border-cyan": {
+      "css": "--color-border-cyan",
+      "light": "#85d5e9",
+      "dark": "#49adc4",
+      "pinned": false
+    },
+    "border-emphasized": {
+      "css": "--color-border-emphasized",
+      "light": "#d4d4d4",
+      "dark": "#525252",
+      "pinned": false
+    },
+    "border-error": {
+      "css": "--color-border-error",
+      "light": "#c0262c",
+      "dark": "#ffaea7",
+      "pinned": false
+    },
+    "border-gray": {
+      "css": "--color-border-gray",
+      "light": "#d4d4d4",
+      "dark": "#262626",
+      "pinned": false
+    },
+    "border-green": {
+      "css": "--color-border-green",
+      "light": "#aad4a9",
+      "dark": "#6ab26b",
+      "pinned": false
+    },
+    "border-info": {
+      "css": "--color-border-info",
+      "light": "#0067ce",
+      "dark": "#a1caff",
+      "pinned": false
+    },
+    "border-orange": {
+      "css": "--color-border-orange",
+      "light": "#ffc7a1",
+      "dark": "#df843f",
+      "pinned": false
+    },
+    "border-pink": {
+      "css": "--color-border-pink",
+      "light": "#ffc0d7",
+      "dark": "#fc78b1",
+      "pinned": false
+    },
+    "border-purple": {
+      "css": "--color-border-purple",
+      "light": "#f3bfff",
+      "dark": "#d885eb",
+      "pinned": false
+    },
+    "border-red": {
+      "css": "--color-border-red",
+      "light": "#ffaea7",
+      "dark": "#fa6762",
+      "pinned": false
+    },
+    "border-success": {
+      "css": "--color-border-success",
+      "light": "#2f7d33",
+      "dark": "#90ca90",
+      "pinned": false
+    },
+    "border-teal": {
+      "css": "--color-border-teal",
+      "light": "#90d7c8",
+      "dark": "#4fb1a0",
+      "pinned": false
+    },
+    "border-warning": {
+      "css": "--color-border-warning",
+      "light": "#836700",
+      "dark": "#eec448",
+      "pinned": false
+    },
+    "border-yellow": {
+      "css": "--color-border-yellow",
+      "light": "#e3c36c",
+      "dark": "#c29900",
+      "pinned": false
+    },
+    "error": {
+      "css": "--color-error",
+      "light": "#c9303a",
+      "dark": "#ff705d",
+      "pinned": false
+    },
+    "error-muted": {
+      "css": "--color-error-muted",
+      "light": "#ffc4be",
+      "dark": "#ff98903d",
+      "pinned": false
+    },
+    "focus": {
+      "css": "--color-focus",
+      "light": "#6c3cff",
+      "dark": "#6c3cff",
+      "pinned": true
+    },
+    "icon-accent": {
+      "css": "--color-icon-accent",
+      "light": "#602eea",
+      "dark": "#c1c1f0",
+      "pinned": false
+    },
+    "icon-blue": {
+      "css": "--color-icon-blue",
+      "light": "#003978",
+      "dark": "#88bcff",
+      "pinned": false
+    },
+    "icon-cyan": {
+      "css": "--color-icon-cyan",
+      "light": "#004351",
+      "dark": "#71c7dd",
+      "pinned": false
+    },
+    "icon-disabled": {
+      "css": "--color-icon-disabled",
+      "light": "#919191",
+      "dark": "#525252",
+      "pinned": false
+    },
+    "icon-error": {
+      "css": "--color-icon-error",
+      "light": "#c0262c",
+      "dark": "#ffaea7",
+      "pinned": false
+    },
+    "icon-gray": {
+      "css": "--color-icon-gray",
+      "light": "#474747",
+      "dark": "#9e9e9e",
+      "pinned": false
+    },
+    "icon-green": {
+      "css": "--color-icon-green",
+      "light": "#00490b",
+      "dark": "#90ca90",
+      "pinned": false
+    },
+    "icon-info": {
+      "css": "--color-icon-info",
+      "light": "#0067ce",
+      "dark": "#a1caff",
+      "pinned": false
+    },
+    "icon-orange": {
+      "css": "--color-icon-orange",
+      "light": "#622700",
+      "dark": "#ff9e55",
+      "pinned": false
+    },
+    "icon-pink": {
+      "css": "--color-icon-pink",
+      "light": "#70003f",
+      "dark": "#fd92bd",
+      "pinned": false
+    },
+    "icon-primary": {
+      "css": "--color-icon-primary",
+      "light": "#000000",
+      "dark": "#ffffff",
+      "pinned": false
+    },
+    "icon-purple": {
+      "css": "--color-icon-purple",
+      "light": "#5c0e6c",
+      "dark": "#e496f6",
+      "pinned": false
+    },
+    "icon-red": {
+      "css": "--color-icon-red",
+      "light": "#76000c",
+      "dark": "#ff9890",
+      "pinned": false
+    },
+    "icon-secondary": {
+      "css": "--color-icon-secondary",
+      "light": "#6a6a6a",
+      "dark": "#9e9e9e",
+      "pinned": false
+    },
+    "icon-success": {
+      "css": "--color-icon-success",
+      "light": "#2f7d33",
+      "dark": "#90ca90",
+      "pinned": false
+    },
+    "icon-teal": {
+      "css": "--color-icon-teal",
+      "light": "#00463d",
+      "dark": "#81c9bb",
+      "pinned": false
+    },
+    "icon-warning": {
+      "css": "--color-icon-warning",
+      "light": "#836700",
+      "dark": "#eec448",
+      "pinned": false
+    },
+    "icon-yellow": {
+      "css": "--color-icon-yellow",
+      "light": "#4b3900",
+      "dark": "#e2b623",
+      "pinned": false
+    },
+    "info": {
+      "css": "--color-info",
+      "light": "#0074e2",
+      "dark": "#6d9cfe",
+      "pinned": false
+    },
+    "info-muted": {
+      "css": "--color-info-muted",
+      "light": "#b9d7ff",
+      "dark": "#88bcff3d",
+      "pinned": false
+    },
+    "neutral": {
+      "css": "--color-neutral",
+      "light": "#0000000f",
+      "dark": "#ffffff1a",
+      "pinned": false
+    },
+    "on-accent": {
+      "css": "--color-on-accent",
+      "light": "#ffffff",
+      "dark": "#ffffff",
+      "pinned": true
+    },
+    "on-dark": {
+      "css": "--color-on-dark",
+      "light": "#ffffff",
+      "dark": "#ffffff",
+      "pinned": true
+    },
+    "on-error": {
+      "css": "--color-on-error",
+      "light": "#ffffff",
+      "dark": "#111111",
+      "pinned": false
+    },
+    "on-error-muted": {
+      "css": "--color-on-error-muted",
+      "light": "#76000c",
+      "dark": "#ffaea7",
+      "pinned": false
+    },
+    "on-info": {
+      "css": "--color-on-info",
+      "light": "#ffffff",
+      "dark": "#111111",
+      "pinned": false
+    },
+    "on-info-muted": {
+      "css": "--color-on-info-muted",
+      "light": "#003978",
+      "dark": "#a1caff",
+      "pinned": false
+    },
+    "on-light": {
+      "css": "--color-on-light",
+      "light": "#111111",
+      "dark": "#111111",
+      "pinned": true
+    },
+    "on-success": {
+      "css": "--color-on-success",
+      "light": "#ffffff",
+      "dark": "#111111",
+      "pinned": false
+    },
+    "on-success-muted": {
+      "css": "--color-on-success-muted",
+      "light": "#00490b",
+      "dark": "#90ca90",
+      "pinned": false
+    },
+    "on-warning": {
+      "css": "--color-on-warning",
+      "light": "#111111",
+      "dark": "#111111",
+      "pinned": true
+    },
+    "on-warning-muted": {
+      "css": "--color-on-warning-muted",
+      "light": "#4b3900",
+      "dark": "#eec448",
+      "pinned": false
+    },
+    "overlay": {
+      "css": "--color-overlay",
+      "light": "#00000080",
+      "dark": "#000000cc",
+      "pinned": false
+    },
+    "overlay-hover": {
+      "css": "--color-overlay-hover",
+      "light": "#0000000d",
+      "dark": "#ffffff0d",
+      "pinned": false
+    },
+    "overlay-pressed": {
+      "css": "--color-overlay-pressed",
+      "light": "#0000001a",
+      "dark": "#ffffff1a",
+      "pinned": false
+    },
+    "shadow": {
+      "css": "--color-shadow",
+      "light": "#0000001a",
+      "dark": "#0000004d",
+      "pinned": false
+    },
+    "skeleton": {
+      "css": "--color-skeleton",
+      "light": "#d4d4d4",
+      "dark": "#525252",
+      "pinned": false
+    },
+    "success": {
+      "css": "--color-success",
+      "light": "#198100",
+      "dark": "#64af4c",
+      "pinned": false
+    },
+    "success-muted": {
+      "css": "--color-success-muted",
+      "light": "#bce0bb",
+      "dark": "#90ca903d",
+      "pinned": false
+    },
+    "text-accent": {
+      "css": "--color-text-accent",
+      "light": "#602eea",
+      "dark": "#c1c1f0",
+      "pinned": false
+    },
+    "text-blue": {
+      "css": "--color-text-blue",
+      "light": "#003978",
+      "dark": "#a1caff",
+      "pinned": false
+    },
+    "text-cyan": {
+      "css": "--color-text-cyan",
+      "light": "#004351",
+      "dark": "#85d5e9",
+      "pinned": false
+    },
+    "text-disabled": {
+      "css": "--color-text-disabled",
+      "light": "#919191",
+      "dark": "#525252",
+      "pinned": false
+    },
+    "text-error": {
+      "css": "--color-text-error",
+      "light": "#c0262c",
+      "dark": "#ffaea7",
+      "pinned": false
+    },
+    "text-gray": {
+      "css": "--color-text-gray",
+      "light": "#1b1b1b",
+      "dark": "#d4d4d4",
+      "pinned": false
+    },
+    "text-green": {
+      "css": "--color-text-green",
+      "light": "#00490b",
+      "dark": "#90ca90",
+      "pinned": false
+    },
+    "text-info": {
+      "css": "--color-text-info",
+      "light": "#0067ce",
+      "dark": "#a1caff",
+      "pinned": false
+    },
+    "text-orange": {
+      "css": "--color-text-orange",
+      "light": "#622700",
+      "dark": "#ffb37e",
+      "pinned": false
+    },
+    "text-pink": {
+      "css": "--color-text-pink",
+      "light": "#70003f",
+      "dark": "#ffa9ca",
+      "pinned": false
+    },
+    "text-primary": {
+      "css": "--color-text-primary",
+      "light": "#000000",
+      "dark": "#ffffff",
+      "pinned": false
+    },
+    "text-purple": {
+      "css": "--color-text-purple",
+      "light": "#5c0e6c",
+      "dark": "#eaacf8",
+      "pinned": false
+    },
+    "text-red": {
+      "css": "--color-text-red",
+      "light": "#76000c",
+      "dark": "#ffaea7",
+      "pinned": false
+    },
+    "text-secondary": {
+      "css": "--color-text-secondary",
+      "light": "#474747",
+      "dark": "#9e9e9e",
+      "pinned": false
+    },
+    "text-success": {
+      "css": "--color-text-success",
+      "light": "#2f7d33",
+      "dark": "#90ca90",
+      "pinned": false
+    },
+    "text-teal": {
+      "css": "--color-text-teal",
+      "light": "#00463d",
+      "dark": "#90d7c8",
+      "pinned": false
+    },
+    "text-warning": {
+      "css": "--color-text-warning",
+      "light": "#836700",
+      "dark": "#eec448",
+      "pinned": false
+    },
+    "text-yellow": {
+      "css": "--color-text-yellow",
+      "light": "#4b3900",
+      "dark": "#eec448",
+      "pinned": false
+    },
+    "tint-hover": {
+      "css": "--color-tint-hover",
+      "light": "#000000",
+      "dark": "#ffffff",
+      "pinned": false
+    },
+    "track": {
+      "css": "--color-track",
+      "light": "#ccd3db",
+      "dark": "#5a5e66",
+      "pinned": false
+    },
+    "warning": {
+      "css": "--color-warning",
+      "light": "#ffce2f",
+      "dark": "#ffce2f",
+      "pinned": true
+    },
+    "warning-muted": {
+      "css": "--color-warning-muted",
+      "light": "#fae19e",
+      "dark": "#e2b6233d",
+      "pinned": false
+    },
+    "brand-amazon": {
+      "css": "--color-brand-amazon",
+      "light": "#000000",
+      "dark": "#ffffff",
+      "pinned": false
+    },
+    "brand-x": {
+      "css": "--color-brand-x",
+      "light": "#000000",
+      "dark": "#ffffff",
+      "pinned": false
+    },
+    "brand-instagram-1": {
+      "css": "--color-brand-instagram-1",
+      "light": "#feda75",
+      "dark": "#feda75",
+      "pinned": true
+    },
+    "brand-instagram-2": {
+      "css": "--color-brand-instagram-2",
+      "light": "#d62976",
+      "dark": "#d62976",
+      "pinned": true
+    },
+    "brand-instagram-3": {
+      "css": "--color-brand-instagram-3",
+      "light": "#4f5bd5",
+      "dark": "#4f5bd5",
+      "pinned": true
+    },
+    "brand-linkedin": {
+      "css": "--color-brand-linkedin",
+      "light": "#0a66c2",
+      "dark": "#0a66c2",
+      "pinned": true
+    },
+    "brand-reddit": {
+      "css": "--color-brand-reddit",
+      "light": "#ff4500",
+      "dark": "#ff4500",
+      "pinned": true
+    }
+  },
+  "space": {
+    "3xs": "2px",
+    "2xs": "4px",
+    "xs": "8px",
+    "sm": "12px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "40px",
+    "2xl": "64px",
+    "3xl": "96px",
+    "4xl": "144px"
+  },
+  "radius": {
+    "none": "0px",
+    "inner": "6px",
+    "element": "10px",
+    "container": "12px",
+    "card": "12px",
+    "page": "28px",
+    "chat": "28px",
+    "pill": "999px",
+    "full": "9999px"
+  },
+  "size": {
+    "element-sm": "32px",
+    "element-md": "36px",
+    "element-lg": "40px"
+  },
+  "fontFamily": {
+    "body": "\"Geist Variable\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "heading": "\"Geist Variable\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+    "code": "\"Geist Mono Variable\", \"SF Mono\", Monaco, Consolas, monospace"
+  },
+  "fontWeight": {
+    "normal": "400",
+    "medium": "500",
+    "semibold": "600",
+    "bold": "700"
+  },
+  "text": {
+    "xs": "0.75rem",
+    "sm": "0.875rem",
+    "md": "1rem",
+    "lg": "1.2rem",
+    "xl": "1.44rem",
+    "2xl": "1.728rem",
+    "3xl": "2.074rem"
+  },
+  "motion": {
+    "ease": {
+      "out": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "in": "cubic-bezier(0.7, 0, 0.84, 0)",
+      "in-out": "cubic-bezier(0.65, 0, 0.35, 1)"
+    },
+    "duration": {
+      "micro": "120ms",
+      "short": "220ms",
+      "long": "420ms"
+    }
+  },
+  "z": {
+    "base": 1,
+    "raised": 10,
+    "dropdown": 100,
+    "sticky": 200,
+    "sticky-nav": 300,
+    "modal": 400,
+    "toast": 500,
+    "tooltip": 600
+  },
+  "layout": {
+    "container": "1440px",
+    "gutter": "64px",
+    "gap-columns": "32px"
+  }
+}
