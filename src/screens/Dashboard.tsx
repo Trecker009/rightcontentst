@@ -35,9 +35,9 @@ export function DashboardScreen() {
           </VStack>
           <FirstSteps
             steps={[
-              {title: 'Connect your website', description: 'Add your Content API key or a deploy hook so articles go live on your site.', href: href('settings/website'), actionLabel: 'Connect', tone: 'pink', isDone: has},
+              {title: 'Connect your website', description: 'Add your Content API key or a deploy hook so articles go live on your site.', href: href('settings/website'), actionLabel: 'Connect', tone: 'ghost', textTone: 'green', isDone: has},
               {title: 'Write an article', description: 'Generate from keywords, or import one you already have at no credit cost.', href: href('new-article'), actionLabel: 'New article', isPrimary: true, isDone: has},
-              {title: 'Schedule it', description: 'Pick a date and channel on the calendar.', href: href('calendar'), actionLabel: 'Open calendar', tone: 'pink'},
+              {title: 'Schedule it', description: 'Pick a date and channel on the calendar.', href: href('calendar'), actionLabel: 'Open calendar', tone: 'ink'},
             ]}
           />
         </VStack>

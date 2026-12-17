@@ -17,8 +17,14 @@ export interface FirstStep {
   isDone?: boolean;
   /** The current step: it carries the page's one primary button. */
   isPrimary?: boolean;
-  /** A supporting action in the palette's pink, set apart from the purple primary. */
-  tone?: 'pink';
+  /**
+   * A supporting action's weight, below the purple primary:
+   * 'ink' is the design system's black for the live next step, 'ghost' is the
+   * quiet treatment for a step already done.
+   */
+  tone?: 'ink' | 'ghost';
+  /** Tints the action's label with the design system's green (e.g. a Connect action). */
+  textTone?: 'green';
 }
 
 /**
@@ -34,12 +40,14 @@ export function FirstSteps({steps}: {steps: FirstStep[]}) {
         const button = (
           <Button
             label={step.actionLabel}
-            variant={step.isPrimary || step.tone === 'pink' ? 'primary' : 'secondary'}
+            variant={step.isPrimary || step.tone === 'ink' ? 'primary' : step.tone === 'ghost' ? 'ghost' : 'secondary'}
             href={step.href}
           />
         );
-        // A pink step fills the button from the palette's pink via .rc-pink.
-        const action = step.tone === 'pink' ? <HStack className="rc-pink">{button}</HStack> : button;
+        // An ink step fills the button with the design system's black via .rc-ink;
+        // a green text tone tints a ghost action's label via .rc-green.
+        const className = step.tone === 'ink' ? 'rc-ink' : step.textTone === 'green' ? 'rc-green' : undefined;
+        const action = className ? <HStack className={className}>{button}</HStack> : button;
         return (
           <Fragment key={step.title}>
             {i > 0 && <Divider />}

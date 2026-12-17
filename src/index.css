@@ -49,23 +49,33 @@
 /* Sidebar link icons a step above the theme's small icon: 20px. */
 .astryx-side-nav-item .astryx-icon { width: 1.25rem; height: 1.25rem; }
 
-/* Secondary CTAs in the pink already in the palette (Connect, Open calendar):
-   the brand purple stays the single primary action (New article). The pink
-   surface fills the button, its dark-pink text carries the label. */
-.rc-pink {
-  --color-accent: var(--color-background-pink);
-  --color-on-accent: var(--color-text-pink);
-  --color-focus: var(--color-border-pink);
+/* Secondary CTAs in the design system's black (Connect, Open calendar): the
+   brand purple stays the single primary action (New article). The ink token
+   fills the button and the body colour carries the label, so it inverts to a
+   light fill with dark text in dark mode. */
+.rc-ink {
+  --color-accent: var(--color-text-primary);
+  --color-on-accent: var(--color-background-body);
+  --color-focus: var(--color-text-primary);
 }
 
-/* Settings / SEO switch: the selected segment in the same pink, so the active
+/* Connect action: its label in the design system's green, the quiet ghost
+   treatment kept. The accent carries focus and hover; the label colour is set
+   directly so the ghost text reads green in both modes. */
+.rc-green {
+  --color-accent: var(--color-text-green);
+  --color-focus: var(--color-text-green);
+}
+.rc-green .astryx-button { color: var(--color-text-green); }
+
+/* Settings / SEO switch: the selected segment in the same black, so the active
    view reads at a glance instead of a near-white pill on a grey track. */
 .rc-seg .astryx-segmented-control-item[data-selected="selected"] {
-  background-color: var(--color-background-pink);
-  color: var(--color-text-pink);
+  background-color: var(--color-text-primary);
+  color: var(--color-background-body);
 }
 .rc-seg .astryx-segmented-control > div[role="none"] {
-  background-color: var(--color-background-pink);
+  background-color: var(--color-text-primary);
 }
 
 /* Schema types (Organization, BlogPosting, FAQ): each in its own hairline frame
