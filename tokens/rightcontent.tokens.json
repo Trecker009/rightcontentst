@@ -236,8 +236,8 @@
     "focus": {
       "css": "--color-focus",
       "light": "#6c3cff",
-      "dark": "#6c3cff",
-      "pinned": true
+      "dark": "#9d84ff",
+      "pinned": false
     },
     "icon-accent": {
       "css": "--color-icon-accent",

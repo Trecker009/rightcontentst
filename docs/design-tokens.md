@@ -13,7 +13,7 @@ Every colour is a `light-dark(light, dark)` pair: the browser picks the value fr
 | `--color-accent-muted` | `#d1d1ef` | `#432f99` |  |
 | `--color-error` | `#c9303a` | `#ff705d` |  |
 | `--color-error-muted` | `#ffc4be` | `#ff98903d` |  |
-| `--color-focus` | `#6c3cff` | `#6c3cff` | pinned |
+| `--color-focus` | `#6c3cff` | `#9d84ff` |  |
 | `--color-info` | `#0074e2` | `#6d9cfe` |  |
 | `--color-info-muted` | `#b9d7ff` | `#88bcff3d` |  |
 | `--color-neutral` | `#0000000f` | `#ffffff1a` |  |
@@ -268,8 +268,4 @@ Computed by `scripts/build-tokens.mjs` from the values above. 4.5:1 for text, 3:
 | On-accent label on primary button | 5.63:1 | 5.63:1 | 4.5:1 | pass / pass |
 | Disabled text on surface (exempt from AA) | 3.15:1 | 1.94:1 | - | exempt |
 | Control border on surface (UI, 3:1) | 3.74:1 | 3.38:1 | 3:1 | pass / pass |
-| Focus ring on surface (UI, 3:1) | 5.63:1 | 2.69:1 | 3:1 | pass / FAIL |
-
-**Known gaps:**
-
-- Focus ring on surface (UI, 3:1) (light 5.63, dark 2.69)
+| Focus ring on surface (UI, 3:1) | 5.63:1 | 5.17:1 | 3:1 | pass / pass |

@@ -63,7 +63,7 @@ Consequences for developers:
 
 1. **Never write a hex or rgb value in a component or screen.** Use a token. The only hex values in `src/` are the theme's own (`BRAND_PRIMARY`, `--color-on-accent`). This was audited: a search for hex/rgb/hsl outside `tokens.css` and the theme returns nothing.
 2. **Do not branch on mode in JS.** If you think you need to, you need a new token.
-3. **Pinned tokens** hold the same value in both modes on purpose: `--color-accent`, `--color-on-accent`, `--color-focus` (`#6C3CFF` / `#FFFFFF` / `#6C3CFF`). The brand fill never shifts.
+3. **Pinned tokens** hold the same value in both modes on purpose: `--color-accent` and `--color-on-accent` (`#6C3CFF` / `#FFFFFF`). The brand fill never shifts. `--color-focus` is the exception: `#6C3CFF` in light, `#9D84FF` in dark, because the brand purple is only 2.69:1 on the dark surface (needs 3:1); the lighter value is 5.17:1.
 4. **Tints are paired, not inverted.** Light mode uses a pale fill with a dark label (`--color-background-green` + `--color-text-green`); dark mode uses a deep fill with a light label. Always pick the fill and label as a pair from the same hue (green, blue, red, yellow, purple, pink, orange, teal, cyan, gray).
 5. Translucent tokens (`--color-border`, `--color-overlay*`, `*-muted` in dark) are composited over the surface they sit on, so contrast depends on the layer beneath. Do not put `*-muted` fills on an unexpected background.
 6. To test a mode without changing your OS: Chrome DevTools, Rendering panel, "Emulate CSS media feature prefers-color-scheme".
@@ -78,7 +78,7 @@ Consequences for developers:
 | `--color-ink` / `--color-ink-2` | `--color-text-primary` / `--color-text-secondary` |
 | `--color-rule` | `--color-border` |
 | `--color-muted` | `--color-border-control` |
-| `--color-focus` | `--color-accent` |
+| `--color-focus` | own `light-dark()` pair (see section 4, point 3), not an alias |
 | `--radius-card` | `--radius-container` |
 
 New code should prefer the Astryx names.
@@ -146,7 +146,7 @@ Defined in `src/rc/router.ts` (hash routes, so refresh, Back and shared links wo
 
 All numbers come from running checks, not from assumption.
 
-- **Token contrast** (`docs/design-tokens.md`, bottom): 17 of the 18 pairs with a target pass in both modes (the 19th, disabled text, is exempt from WCAG). Every text pair passes 4.5:1; the one failure is the dark-mode focus ring, see Known gaps.
+- **Token contrast** (`docs/design-tokens.md`, bottom): All 18 pairs with a target pass in both modes (the 19th, disabled text, is exempt from WCAG).
 - **Rendered text scan**: every visible text node on all 20 routes was checked against its effective background (alpha composited), once in light (978 nodes) and once in dark (959 nodes). **No text fell below 4.5:1** (3:1 for large text). The light run included a deliberately low-contrast control element, which the scanner flagged on every route, confirming it can detect failures. The dark run used the same scanner without the control. Disabled controls are exempt from WCAG and were skipped.
 - **Build**: `npm run build` (typecheck plus production build) passes. `npm run lint` reports warnings only (React refs read during render in `EditorToolbar.tsx`; a mixed-export warning in `SchemaMarkup.tsx`). No errors.
 - **Keyboard**: `base.css` applies a 2px `--color-focus` ring on `:focus-visible`. Text fields show it on the field box instead of the bare input (rule in `index.css`).
@@ -154,10 +154,9 @@ All numbers come from running checks, not from assumption.
 
 ### Known gaps (open work for the team)
 
-1. **Focus ring in dark mode is 2.69:1** against `--color-background-surface` (needs 3:1 for a UI component). Cause: `--color-focus` is pinned to the brand purple in both modes. Suggested fix: make `--color-focus` a `light-dark()` pair with a lighter purple in dark (for example around `#9d84ff`), leaving `--color-accent` untouched so the brand fill does not change. This is a design decision, so it was documented rather than changed.
-2. **Astryx internals** the project cannot restyle without forking: the 20px bare input reading inside the 32px field box, the 28px calendar-day and Collapsible buttons, and table-head rules that bleed 24px. These were waived on the record in the header of `src/index.css`.
-3. Two `oxlint` warnings listed above.
-4. Visual review of dark mode was done by screenshot on the dashboard plus the automated scan on all routes. A designer pass over each screen in dark is still worth doing.
+1. **Astryx internals** the project cannot restyle without forking: the 20px bare input reading inside the 32px field box, the 28px calendar-day and Collapsible buttons, and table-head rules that bleed 24px. These were waived on the record in the header of `src/index.css`.
+2. Two `oxlint` warnings listed above.
+3. Visual review of dark mode was done by screenshot on the dashboard plus the automated scan on all routes. A designer pass over each screen in dark is still worth doing.
 
 ## 8. Figma file ("RC PDS")
 

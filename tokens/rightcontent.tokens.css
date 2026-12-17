@@ -39,7 +39,7 @@
   --color-border-yellow: light-dark(#e3c36c, #c29900);
   --color-error: light-dark(#c9303a, #ff705d);
   --color-error-muted: light-dark(#ffc4be, #ff98903d);
-  --color-focus: light-dark(#6c3cff, #6c3cff);
+  --color-focus: light-dark(#6c3cff, #9d84ff);
   --color-icon-accent: light-dark(#602eea, #c1c1f0);
   --color-icon-blue: light-dark(#003978, #88bcff);
   --color-icon-cyan: light-dark(#004351, #71c7dd);
